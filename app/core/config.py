@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     llm_provider: str = "ollama"  # "ollama" (local) or "openai_compatible" (hosted)
     llm_api_base_url: str = "https://generativelanguage.googleapis.com/v1beta/openai"
     llm_api_key: str = ""
-    llm_api_model: str = "gemini-3.8-flash"
+    llm_api_model: str = "gemini-3.5-flash-lite"
     database_url: str = "sqlite:///file:data/sales.db?mode=ro&uri=true"
     sql_dialect: str = "sqlite"
     max_rows: int = 200
