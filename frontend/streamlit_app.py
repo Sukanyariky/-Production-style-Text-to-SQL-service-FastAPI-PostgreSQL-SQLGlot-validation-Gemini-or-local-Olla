@@ -83,7 +83,7 @@ for past_question, past_answer in st.session_state.history:
     with st.chat_message("assistant"):
         show_answer(past_answer)
 
-question = st.chat_input("Example: Which region has the highest total sales?")
+question = st.chat_input("Example: Which carrier has the most delayed shipments?")
 if question:
     with st.chat_message("user"):
         st.write(question)
